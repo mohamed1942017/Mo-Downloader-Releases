@@ -1,20 +1,26 @@
 <p align="center"><img src="Mo.png" width="104" alt="Mo"></p>
 <h1 align="center">Mo-Downloader</h1>
-<p align="center"><b>Windows 10 / 11 · x64 · v1.1.0.4</b><br>Mohamed Abdelmaksoud</p>
+<p align="center"><b>Windows 10 / 11 · x64 · v1.1.0.4 R2</b><br>Mohamed Abdelmaksoud</p>
 
 مدير تحميلات لويندوز بواجهة عربية وإنجليزية. تقدر توقف التنزيل وتكمّله من نفس المكان لو الخادم بيدعم الاستكمال، وتحدّد السرعة، وتجدول مجموعة ملفات علشان تنزل في وقت يناسبك.
 
-## [تحميل Mo-Downloader-Setup.exe لويندوز](https://github.com/mohamed1942017/Mo-Downloader-Releases/releases/download/v1.1.0.4/Mo-Downloader-Setup.exe)
+## [تحميل Mo-Downloader-Setup.exe لويندوز](https://github.com/mohamed1942017/Mo-Downloader-Releases/releases/download/v1.1.0.4-r2/Mo-Downloader-Setup.exe)
 
-**المثبّت الكامل بيضم البرنامج وإضافات المتصفحات.** تقدر تستخدمه لأول مرة أو للتحديث من أي إصدار سابق.
+**حزمة R2 بتضم البرنامج وإضافات المتصفحات وأدوات الفيديو.** تقدر تثبّتها مباشرة من غير ما تنزّل إصدار أقدم. هتلاقي رقم البرنامج والإضافة 1.1.0.4 لأن التغيير في حزمة التثبيت والنسخة المحمولة.
+
+أدوات **yt-dlp وFFmpeg وQuickJS** موجودة في مجلد **tools** وجاهزة من أول تشغيل. الإنترنت مطلوب للوصول للمواقع وتنزيل المحتوى. الجودات المتاحة بتختلف من فيديو للتاني.
 
 - **أول تثبيت** افتح المثبّت واتبع التعليمات، وبعدها شغّل البرنامج.
 - **لو عندك نسخة سابقة** اختار **Exit** من أيقونة البرنامج جنب الساعة، وشغّل المثبّت في نفس المجلد. لو الإضافة متفعلة، اضغط **Reload** من صفحة الإضافات وحدّث التبويبات المفتوحة.
-- **للتشغيل بدون تثبيت** فك ضغط [Mo-Downloader-Windows-x64.zip](https://github.com/mohamed1942017/Mo-Downloader-Releases/releases/download/v1.1.0.4/Mo-Downloader-Windows-x64.zip) بالكامل وافتح **Mo-Downloader.exe**.
+- **للتشغيل بدون تثبيت** فك ضغط [Mo-Downloader-Windows-x64.zip](https://github.com/mohamed1942017/Mo-Downloader-Releases/releases/download/v1.1.0.4-r2/Mo-Downloader-Windows-x64.zip) بالكامل وافتح **Mo-Downloader.exe**.
 
-[دليل الاستخدام بالعربي](Mo-Downloader-v1.1.0.4-Guide-AR.pdf) · [بصمات ملفات التنزيل](https://github.com/mohamed1942017/Mo-Downloader-Releases/releases/download/v1.1.0.4/SHA256SUMS.txt) · [صفحة الإصدار](https://github.com/mohamed1942017/Mo-Downloader-Releases/releases/tag/v1.1.0.4)
+[دليل الاستخدام بالعربي](Mo-Downloader-v1.1.0.4-Guide-AR.pdf) · [بصمات ملفات التنزيل](https://github.com/mohamed1942017/Mo-Downloader-Releases/releases/download/v1.1.0.4-r2/SHA256SUMS.txt) · [صفحة الإصدار](https://github.com/mohamed1942017/Mo-Downloader-Releases/releases/tag/v1.1.0.4-r2)
 
 ملفات **Source code** اللي GitHub بيولّدها تلقائيًا بتضم محتويات صفحة التنزيل فقط.
+
+## لو ظهرت رسالة yt-dlp.exe is missing
+
+ثبّت حزمة R2 في نفس مجلد البرنامج، واقفل تبويب الفيديو القديم وافتح الرابط في تبويب جديد. في النسخة المحمولة اتأكد إن مجلد **tools** جنب **Mo-Downloader.exe**. لتحديث أداة الفيديو لاحقًا، افتح **Help → Check for updates (video downloader)**.
 
 ## الجديد في 1.1.0.4
 
@@ -61,3 +67,8 @@
 ## شروط الاستخدام
 
 للاستخدام الشخصي غير التجاري فقط. يُمنع تعديل البرنامج أو إعادة توزيعه أو بيعه. مسموح تغيير الإعدادات من الواجهة. تسري [شروط النسخة](PERSONAL-USE.txt) على الأجزاء التي يملك مطوّر الإصدار حق ترخيصها، مع بقاء تراخيص المكوّنات المستقلة كما هي في مجلد **legal**.
+
+
+## أدوات الفيديو وتراخيصها
+
+مجلد **tools** بيضم إشعارات التراخيص ومراجع البناء. كل أداة مستقلة وتحتفظ بشروطها. ملفات المصدر متاحة من [yt-dlp 2026.12.12](https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.tar.gz) و[QuickJS-NG v0.18.0](https://github.com/quickjs-ng/quickjs/tree/v0.18.0) و[FFmpeg ومكوناته](https://github.com/mohamed1942017/Mo-Downloader-Releases/releases/tag/tools-ffmpeg-1).
