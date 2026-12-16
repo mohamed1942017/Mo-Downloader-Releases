@@ -1,0 +1,17 @@
+﻿Mo-Downloader
+شروط الاستخدام الشخصي
+
+يسمح لك بتثبيت النسخة التي حصلت عليها بإذن وتشغيلها على أجهزتك الخاصة لأغراض شخصية غير تجارية فقط. يمكنك تغيير إعدادات البرنامج من داخل الواجهة.
+
+لا يُسمح بتعديل البرنامج أو كوده المصدري أو إضافاته أو اسمه أو شعاره أو إنشاء نسخة مشتقة منه. لا يُسمح ببيع البرنامج أو تأجيره أو استخدامه تجاريًا أو إعادة نشره أو رفعه أو توزيعه، مجانًا أو بمقابل.
+
+تنطبق هذه الشروط على إضافات وتعديلات Mohamed Abdelmaksoud التي يملك حق ترخيصها في إصدار Mo-Downloader. تظل حقوق العمل الأصلي ومكونات الطرف الثالث خاضعة لتراخيصها وإشعاراتها المستقلة. لا تقيّد هذه الشروط أي حقوق تمنحها تلك التراخيص أو يضمنها القانون. راجع LICENSE وORIGIN.txt وTHIRD-PARTY-NOTICES.txt في مجلد legal.
+
+Mo-Downloader
+Personal use terms
+
+You may install and run an authorized copy on your own devices for personal, non-commercial use only. You may change settings through the user interface.
+
+You may not modify the program, source code, extensions, name or logo, or create derivative versions. You may not sell, rent, commercially use, republish, upload or redistribute it, whether free of charge or for payment.
+
+These terms apply to the additions and changes Mohamed Abdelmaksoud is entitled to license in this edition. The original work and third-party components retain their own terms and notices. Nothing here limits rights granted by those licenses or applicable law. See LICENSE, ORIGIN.txt and THIRD-PARTY-NOTICES.txt in the legal folder.
